@@ -35,7 +35,7 @@ h1 {
   font-weight: 300;
   color: #015391;
   text-align: center;
-  margin-top: 2rem;
+  margin-bottom: 2rem;
 }
 
 h2 {
@@ -44,7 +44,6 @@ h2 {
   font-weight: 300;
   color: #2D9D17;
   text-align: center;
-  margin-top: 2rem;
 }
 
 p {

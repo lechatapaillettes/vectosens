@@ -32,6 +32,10 @@
   ],
 
   "contact-title": "Nous contacter",
+  "placeholder-name": "Nom",
+  "placeholder-email": "Email",
+  "placeholder-text": "Racontez-moi votre projet.",
+  "submit": "Envoyer",
 
   "not-found-txt": "La page que vous cherchez n'existe pas.",
   "not-found-link": "Cliquez ici pour retourner à la page d'accueil.",
