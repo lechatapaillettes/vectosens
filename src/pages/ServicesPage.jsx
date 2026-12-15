@@ -15,12 +15,15 @@ const ServicesPage = ({ language }) => {
     <section id="services" className="pages-sections">
       <h1 className="services-title">{texts["services-title"]}</h1>
       <h2 className="services-subtitle">{texts["services-subtitle"]}</h2>
-      <div className="pages-text-container">
-        <div className="services-text">
-          {texts["services-text"].map((paragraph, index) => (
-            <p key={index} dangerouslySetInnerHTML={{ __html: paragraph }} />
-          ))}
-        </div>
+
+      <div className="services-container">
+        <div className="pages-text-container">
+          <div className="services-text">
+            {texts["services-text"].map((paragraph, index) => (
+              <p key={index} dangerouslySetInnerHTML={{ __html: paragraph }} />
+            ))}
+          </div>
+      </div>
       </div>
     </section>
   );

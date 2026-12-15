@@ -3,20 +3,27 @@
 
   "who-title": "Who are we?",
   "who-subtitle": "Rigorous science, independent judgment.",
+  "founder-text": [
+    "<h2>Claudio R. Lazzari</h2>",
+    "• Over 40 years of experience in vector biology",
+    "• Teaching and research in multiple countries and languages",
+    "• Over 200 publications in specialised scientific journals and books",
+    "• Included in Stanford University list of the “World's Top 2% Scientists” in 2026"
+  ],
   "who-text": [
     "We combine decades of university research experience with a practical view of the problems facing companies and institutions.",
-    "• <b>Scientific excellence:</b> validated by many international publications.",
+    "• <b>Scientific excellence:</b> validated by a big number of international publications.",
     "• <b>Independence:</b> our conclusions follow the data, not the client or the product.",
     "• <b>International network:</b> we collaborate with laboratories, experts and organisations of different countries.",
-    "• <b>Communication skills:</b> training and diffusion for all kinds of publics.",
+    "• <b>Communication skills:</b> training and diffusion for all kinds of publics in different languages.",
     "• <b>Flexibility:</b> we adapt each project to the magnitude, timeline and goals of the client."
   ],
 
   "services-title": "Advisory",
   "services-subtitle": "Advise in R+D. From idea to evidence.",
   "services-text": [
-    "We guide and advise the development and evaluation of innovative technologies and products, providing independent scientific expertise and evidence-based guidance throughout the process. Our services span the entire development pathway, from experimental design and protocol development to small-scale laboratory and field testing, critical data analysis, and interpretation of results. We help our clients assess outcomes, identify potential limitations, and determine the most appropriate next steps for further development and validation.",
-    "With particular expertise in mosquito and vector control, we combine scientific rigor, methodological transparency, and comprehensive documentation to ensure data traceability and reproducibility. When projects require specialized facilities, advanced analytical capabilities, or formal accreditation, we coordinate with qualified external laboratories to ensure that testing and evaluation meet the relevant technical and quality standards."
+    "We guide and advise the development and evaluation of innovative technologies and products, providing independent scientific expertise and evidence-based guidance throughout the process. Our services span the entire development pathway, from experimental design and protocol development to small-scale laboratory and field testing, rigorous data analysis, and interpretation of results. We help our clients assess outcomes, identify potential limitations, and determine the most appropriate next steps for further development and validation.",
+    "With particular expertise in mosquito and vector biology, we combine scientific rigour, methodological transparency, and comprehensive documentation to ensure data traceability and reproducibility. When projects require specialised facilities, advanced analytical capabilities, or formal accreditation, we coordinate with qualified external laboratories to ensure that testing and evaluation meet the relevant technical and quality standards."
   ],
 
   "training-title": "Professional training",
@@ -28,7 +35,7 @@
   "outreach-title": "Scientific outreach",
   "outreach-subtitle": "Making science understandable and useful.",
   "outreach-text": [
-    "We turn technical reports and research results into clear messages for decision-makers, clients, media and the public. We write explanatory documents, present talks and conferences, and support the communication of projects and products with an honest, evidence-based approach that never overstates what the data show."
+    "We turn technical reports and research results into clear messages for decision-makers, clients, media and the public. We write explanatory documents, present talks and conferences in English, French and Spanish, and support the communication of projects and products with an honest, evidence-based approach and solid data."
   ],
 
   "contact-title": "Contact us",
