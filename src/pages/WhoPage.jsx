@@ -20,7 +20,21 @@ const WhoPage = ({ language }) => {
       <h2 className="who-subtitle">{texts["who-subtitle"]}</h2>
 
       <div className="who-container">
-        <div className="who-founder-row">
+
+        <div className="pages-text-container">
+          <div className="who-text">
+            {texts["who-text"].map((paragraph, index) => (
+              <p key={index} dangerouslySetInnerHTML={{ __html: paragraph }} />
+            ))}
+          </div>
+        </div>
+
+        <div className="pages-text-container founder-container">
+          <div className="founder-text">
+            {texts["founder-text"].map((paragraph, index) => (
+              <p key={index} dangerouslySetInnerHTML={{ __html: paragraph }} />
+            ))}
+          </div>
           <div className="image-container">
             <img
               src={CL}
@@ -28,21 +42,6 @@ const WhoPage = ({ language }) => {
               alt="Claudio Lazzari"
               className="photo-CL"
             />
-          </div>
-          <div className="pages-text-container">
-            <div className="founder-text">
-              {texts["founder-text"].map((paragraph, index) => (
-                <p key={index} dangerouslySetInnerHTML={{ __html: paragraph }} />
-              ))}
-            </div>
-          </div>
-        </div>
-
-        <div className="pages-text-container">
-          <div className="who-text">
-            {texts["who-text"].map((paragraph, index) => (
-              <p key={index} dangerouslySetInnerHTML={{ __html: paragraph }} />
-            ))}
           </div>
         </div>
       </div>

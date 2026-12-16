@@ -20,7 +20,7 @@ section.contact {
 }
 
 .photo-CL {
-  max-width: 15rem;
+  max-width: 10rem;
   border: 1px solid #015391;
   border-radius: 1rem;
 }
@@ -52,16 +52,15 @@ div.pages-text-container {
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
 }
 
-div.who-founder-row {
+div.founder-container {
   display: flex;
   align-items: center;
   gap: 1rem;
 }
 
-div.who-founder-row > div.pages-text-container {
+div.founder-container > div.founder-text {
   flex: 1;
   min-width: 0;
-  margin: 0;
 }
 
 div.who-container > div.pages-text-container {
@@ -78,7 +77,9 @@ div.who-container > div.pages-text-container {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    min-height: 89vh;
+    flex: 1;
+    min-height: 0;
+    margin-top: 2.5rem;
   }
 
   .logo-big {
@@ -86,12 +87,28 @@ div.who-container > div.pages-text-container {
     margin-top: 5rem;
   }
 
-  div.who-founder-row {
+  div.founder-container {
     flex-direction: column;
-    align-items: stretch;
+    align-items: center;
   }
 
-  div.who-founder-row > div.image-container {
-    align-self: center;
+  div.founder-container > div.founder-text {
+    width: 100%;
+  }
+
+  div.outreach-container,
+  div.services-container,
+  div.training-container,
+  div.who-container {
+    width: 100%;
+  }
+
+  div.who-container {
+    row-gap: 3rem;
+  }
+
+  div.pages-text-container {
+    margin: 0;
+    padding: 1rem;
   }
 }

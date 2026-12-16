@@ -53,6 +53,15 @@ p {
 /* Responsive */
 
 @media only screen and (max-width: 768px) {
+  .app-container {
+    min-height: 100dvh;
+  }
+
+  .main-content {
+    display: flex;
+    flex-direction: column;
+  }
+
   h1 {
     font-size: 2rem;
   }
